@@ -328,6 +328,9 @@ main, .site-footer {
 
 .project-grid .reveal:nth-child(2) { transition-delay: 80ms; }
 .project-grid .reveal:nth-child(3) { transition-delay: 160ms; }
+.project-grid .reveal:nth-child(4) { transition-delay: 240ms; }
+.project-grid .reveal:nth-child(5) { transition-delay: 320ms; }
+.project-grid .reveal:nth-child(6) { transition-delay: 400ms; }
 
 .skills-grid .reveal:nth-child(2) { transition-delay: 60ms; }
 .skills-grid .reveal:nth-child(3) { transition-delay: 120ms; }

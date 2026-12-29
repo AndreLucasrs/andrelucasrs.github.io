@@ -3,16 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="André Lucas — Engenheiro de Software Sênior especializado em sistemas distribuídos e pagamentos (Java/Kotlin). Autor do aegis4j, lib de agentes de IA para a JVM.">
+    <meta name="description" content="André Lucas, Engenheiro de Software Sênior. Sistemas distribuídos e pagamentos em Java/Kotlin. Autor do aegis4j e do orca-software-factory.">
     <meta name="theme-color" content="#0f1420">
     <meta property="og:title" content="André Lucas — Engenheiro de Software">
-    <meta property="og:description" content="Sistemas distribuídos & pagamentos. Java/Kotlin. Autor do aegis4j.">
+    <meta property="og:description" content="Sistemas distribuídos e pagamentos. Java/Kotlin. Autor do aegis4j e do orca-software-factory.">
     <meta property="og:image" content="https://avatars2.githubusercontent.com/u/12537847?s=400&v=4">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
     <link rel="stylesheet" href="css/normalize.css">
-    <link rel="stylesheet" href="css/styles.css?v=6">
+    <link rel="stylesheet" href="css/styles.css?v=7">
     <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
     <link rel="icon" href="img/favicon.ico" type="image/x-icon">
     <title>André Lucas — Engenheiro de Software</title>
@@ -50,14 +50,8 @@
         <section class="hero">
             <p class="eyebrow" data-i18n="hero.eyebrow">Distrito Federal, Brasil</p>
             <h1>André Lucas</h1>
-            <p class="hero-role" data-i18n="hero.role">Engenheiro de Software Sênior — sistemas distribuídos &amp; pagamentos</p>
-            <p class="hero-lede" data-i18n-html="hero.lede">
-                Construo plataformas financeiras que precisam operar com segurança e consistência em escala real —
-                Pix, crédito, assinaturas recorrentes — usadas por milhões de pessoas nos maiores ecossistemas de
-                fintech do Brasil. Nas horas livres, mantenho o
-                <a href="https://github.com/AndreLucasrs/aegis4j"><code>aegis4j</code></a>, uma lib própria de
-                agentes de IA para a JVM.
-            </p>
+            <p class="hero-role" data-i18n="hero.role">Engenheiro de Software Sênior · sistemas distribuídos e pagamentos</p>
+            <p class="hero-lede" data-i18n-html="hero.lede">Desenvolvo sistemas de pagamento desde 2020: Pix, crédito e assinaturas. Hoje estou no Mercado Livre. Nas horas livres, mantenho o <a href="https://github.com/AndreLucasrs/aegis4j"><code>aegis4j</code></a>, uma lib de agentes de IA para a JVM.</p>
             <div class="hero-links">
                 <a class="btn btn-primary" href="mailto:andrelrs.v@gmail.com" data-i18n="hero.emailBtn">Enviar e-mail</a>
                 <a class="btn" href="https://www.linkedin.com/in/andrelucasrs/" target="_blank" rel="noopener">LinkedIn</a>
@@ -68,20 +62,8 @@
         <section id="sobre" class="section">
             <h2 class="section-title"><span class="section-num">01</span> <span data-i18n="sobre.title">Sobre</span></h2>
             <div class="prose">
-                <p data-i18n-html="sobre.p1">
-                    Trabalho com desenvolvimento desde 2015 — comecei estagiando no
-                    <abbr title="Tribunal de Contas da União">TCU</abbr>, passei por consultorias de governo
-                    (BNDES, CGU, Anatel, Sicoob, Sebrae) e, desde 2020, atuo direto em pagamentos: Pix na TQI/PagSeguro,
-                    crédito e débito automático no PicPay, e hoje sistemas de assinatura e catálogo de conteúdo no
-                    Mercado Livre.
-                </p>
-                <p data-i18n-html="sobre.p2">
-                    Sou formado em Análise e Desenvolvimento de Sistemas pelo
-                    <a href="https://www.ifg.edu.br/formosa" target="_blank" rel="noopener">Instituto Federal de Goiás (IFG)</a>,
-                    onde fui bicampeão da maratona de programação com a equipe Fullstack Overkill. Gosto de arquitetura
-                    orientada a eventos, resiliência em sistemas financeiros, e — mais recentemente — de integrar
-                    fluxos com Claude Code no dia a dia (documentação, skills reutilizáveis, validação ponta a ponta).
-                </p>
+                <p data-i18n-html="sobre.p1">Comecei em 2015 como estagiário no <abbr title="Tribunal de Contas da União">TCU</abbr> e depois trabalhei em consultorias que atendiam BNDES, CGU, Anatel, Sicoob e Sebrae. Desde 2020 trabalho com pagamentos: Pix na TQI/PagSeguro, crédito e débito automático no PicPay e, hoje, assinaturas e catálogo de conteúdo no Mercado Livre.</p>
+                <p data-i18n-html="sobre.p2">Sou formado em Análise e Desenvolvimento de Sistemas pelo <a href="https://www.ifg.edu.br/formosa" target="_blank" rel="noopener">Instituto Federal de Goiás (IFG)</a>, onde fui bicampeão da maratona de programação com a equipe Fullstack Overkill. Gosto de arquitetura orientada a eventos e de resiliência em sistemas financeiros. Ultimamente uso o Claude Code no dia a dia para documentação, skills reutilizáveis e validação ponta a ponta.</p>
             </div>
         </section>
 
@@ -89,12 +71,32 @@
             <h2 class="section-title"><span class="section-num">02</span> <span data-i18n="projetos.title">Projetos</span></h2>
             <div class="project-grid">
                 <article class="project-card reveal">
+                    <h3>orca-software-factory</h3>
+                    <p data-i18n-html="proj.orca.desc">Você entrega um card e recebe uma PR em rascunho. Agentes fazem cada etapa no <a href="https://github.com/stablyai/orca" target="_blank" rel="noopener">Orca</a>, um script do branch base decide se o código passa e um modelo de outra família revisa. Quando o aprovador fica em dúvida, o job para e pergunta. Funciona com Claude, Codex, Cursor e outros agentes.</p>
+                    <ul class="tags">
+                        <li>JavaScript</li><li>Node.js</li><li>Orca</li><li>Agentes</li>
+                    </ul>
+                    <a class="card-link" href="https://github.com/AndreLucasrs/orca-software-factory" target="_blank" rel="noopener" data-i18n="proj.viewGithub">Ver no GitHub →</a>
+                </article>
+                <article class="project-card reveal">
+                    <h3>orca-software-factory-plugin</h3>
+                    <p data-i18n-html="proj.orcaPlugin.desc">Painel do <a href="https://github.com/AndreLucasrs/orca-software-factory">orca-software-factory</a> dentro do Orca: lista os jobs e suas etapas, abre o relatório visual, responde às decisões pendentes e inicia jobs novos. Instala pelo catálogo de plugins da comunidade.</p>
+                    <ul class="tags">
+                        <li>TypeScript</li><li>Orca</li>
+                    </ul>
+                    <a class="card-link" href="https://github.com/AndreLucasrs/orca-software-factory-plugin" target="_blank" rel="noopener" data-i18n="proj.viewGithub">Ver no GitHub →</a>
+                </article>
+                <article class="project-card reveal">
+                    <h3>delivery-lens</h3>
+                    <p data-i18n-html="proj.lens.desc">Relatório visual do que foi entregue entre duas revisões do git: um HTML que funciona offline e diagramas Excalidraw de sequência, fluxo e arquitetura. Coloca o pedido ao lado da entrega, com mapa de mudanças, riscos, testes e diff por arquivo. O factory gera um ao fim de cada job.</p>
+                    <ul class="tags">
+                        <li>JavaScript</li><li>Node.js</li><li>Excalidraw</li>
+                    </ul>
+                    <a class="card-link" href="https://github.com/AndreLucasrs/delivery-lens" target="_blank" rel="noopener" data-i18n="proj.viewGithub">Ver no GitHub →</a>
+                </article>
+                <article class="project-card reveal">
                     <h3>aegis4j</h3>
-                    <p data-i18n-html="proj.aegis4j.desc">
-                        Lib Java/Kotlin de harness para agentes de IA na JVM: guardrails, skills com progressive
-                        disclosure, RAG, cliente MCP e model routing — providers e mecanismos construídos do zero,
-                        sem depender de framework de IA de terceiro.
-                    </p>
+                    <p data-i18n-html="proj.aegis4j.desc">Lib Java/Kotlin para colocar agentes de IA em produção na JVM: guardrails, skills com progressive disclosure, RAG, cliente MCP e roteamento de modelo. Os providers são próprios, sem framework de IA de terceiro.</p>
                     <ul class="tags">
                         <li>Java</li><li>Kotlin</li><li>RAG</li><li>MCP</li>
                     </ul>
@@ -102,10 +104,7 @@
                 </article>
                 <article class="project-card reveal">
                     <h3>Cronos</h3>
-                    <p data-i18n-html="proj.cronos.desc">
-                        Vitrine funcional do aegis4j: um app real de gestão de cronograma que usa os 5 pilares da lib
-                        (guardrails, skills, RAG, routing, MCP) em fluxos naturais, testados de ponta a ponta.
-                    </p>
+                    <p data-i18n-html="proj.cronos.desc">App de cronograma de projetos que usa o aegis4j inteiro (guardrails, skills, RAG, roteamento e MCP), com testes de ponta a ponta.</p>
                     <ul class="tags">
                         <li>Java</li><li>Javalin</li><li>pgvector</li>
                     </ul>
@@ -113,9 +112,7 @@
                 </article>
                 <article class="project-card reveal">
                     <h3>Shine Tecnologia</h3>
-                    <p data-i18n-html="proj.shine.desc">
-                        Site da minha marca pessoal de tecnologia — portfólio e blog técnico.
-                    </p>
+                    <p data-i18n-html="proj.shine.desc">Site da minha marca pessoal de tecnologia, com portfólio e blog técnico.</p>
                     <ul class="tags">
                         <li>Next.js</li><li>Tailwind</li>
                     </ul>
@@ -136,11 +133,7 @@
                         <span class="job-dates" data-i18n="exp.meli.dates">dez 2022 — atual</span>
                     </div>
                     <p class="job-role" data-i18n="exp.meli.role">Engenheiro de Software Sênior</p>
-                    <p class="job-desc" data-i18n-html="exp.meli.desc">
-                        No Mercado Pago, atuei no motor de pagamentos recorrentes (Meli+, seguros), do design da
-                        solução ao monitoramento em produção. Desde fev/2025, no Mercado Play, desenvolvo
-                        microsserviços para o catálogo de conteúdos.
-                    </p>
+                    <p class="job-desc" data-i18n-html="exp.meli.desc">No Mercado Pago, trabalhei no motor de pagamentos recorrentes (Meli+, seguros), do design ao monitoramento em produção. Desde fev/2025, no Mercado Play, desenvolvo microsserviços para o catálogo de conteúdos.</p>
                     <ul class="tags">
                         <li>Java</li><li>Spring</li><li>Kafka</li><li>DynamoDB</li><li>AWS</li><li>GCP</li><li>Kubernetes</li>
                     </ul>
@@ -151,11 +144,7 @@
                         <span class="job-dates" data-i18n="exp.picpay.dates">ago 2021 — dez 2022</span>
                     </div>
                     <p class="job-role" data-i18n="exp.picpay.role">Engenheiro de Software Sênior</p>
-                    <p class="job-desc" data-i18n-html="exp.picpay.desc">
-                        Comecei no time de empréstimos, ampliando a oferta após a aquisição do GuiaBolso e integrando
-                        parceiros. Liderei o desenvolvimento e lançamento do débito automático para empréstimos,
-                        sendo promovido a sênior no processo.
-                    </p>
+                    <p class="job-desc" data-i18n-html="exp.picpay.desc">No time de empréstimos, integrei parceiros e ampliei a oferta depois da aquisição do GuiaBolso. Liderei o desenvolvimento e o lançamento do débito automático para empréstimos e fui promovido a sênior.</p>
                     <ul class="tags">
                         <li>Java</li><li>Spring</li><li>Kafka</li><li>MongoDB</li><li>AWS</li><li>Docker</li>
                     </ul>
@@ -166,11 +155,7 @@
                         <span class="job-dates" data-i18n="exp.tqi.dates">set 2020 — ago 2021</span>
                     </div>
                     <p class="job-role" data-i18n="exp.tqi.role">Engenheiro de Software</p>
-                    <p class="job-desc" data-i18n-html="exp.tqi.desc">
-                        Participei do desenvolvimento e lançamento do Pix, otimizando o tempo de resposta de
-                        integrações de transferência, e contribuí para uma nova versão de split de pagamento com
-                        foco em resiliência via arquitetura orientada a eventos.
-                    </p>
+                    <p class="job-desc" data-i18n-html="exp.tqi.desc">Trabalhei no lançamento do Pix e melhorei o tempo de resposta das integrações de transferência. Também ajudei a construir a nova versão do split de pagamento, orientada a eventos.</p>
                     <ul class="tags">
                         <li>Java</li><li>Kotlin</li><li>Spring WebFlux</li><li>Kafka</li><li>PostgreSQL</li>
                     </ul>
@@ -181,7 +166,7 @@
                         <span class="job-dates" data-i18n="exp.tit.dates">jul 2020 — ago 2020</span>
                     </div>
                     <p class="job-role" data-i18n="exp.tit.role">Desenvolvedor Java</p>
-                    <p class="job-desc" data-i18n="exp.tit.desc">Desenvolvimento de features com testes unitários.</p>
+                    <p class="job-desc" data-i18n="exp.tit.desc">Features em Java e Angular, com testes unitários.</p>
                     <ul class="tags">
                         <li>Java</li><li>Spring Boot</li><li>Angular</li>
                     </ul>
@@ -206,7 +191,7 @@
                         <span class="job-dates" data-i18n="exp.mirante.dates">jun 2019 — set 2019</span>
                     </div>
                     <p class="job-role" data-i18n="exp.mirante.role">Desenvolvedor Java</p>
-                    <p class="job-desc" data-i18n="exp.mirante.desc">Desenvolvimento de sistemas Java com Apache Flex e EJB, com testes de unidade.</p>
+                    <p class="job-desc" data-i18n="exp.mirante.desc">Sistemas do Sicoob em Java, com Apache Flex e EJB.</p>
                     <ul class="tags">
                         <li>Java</li><li>EJB</li><li>Apache Flex</li>
                     </ul>
@@ -242,10 +227,7 @@
                         <span class="job-dates" data-i18n="exp.tcu.dates">dez 2015 — ago 2017</span>
                     </div>
                     <p class="job-role" data-i18n="exp.tcu.role">Estagiário de Desenvolvimento Web</p>
-                    <p class="job-desc" data-i18n-html="exp.tcu.desc">
-                        Desenvolvimento de aplicações com Oracle APEX, SQL e PL/SQL, modelagem de dados, documentação
-                        e suporte evolutivo.
-                    </p>
+                    <p class="job-desc" data-i18n-html="exp.tcu.desc">Aplicações em Oracle APEX, SQL e PL/SQL: modelagem de dados, documentação e manutenção.</p>
                     <ul class="tags">
                         <li>Oracle APEX</li><li>PL/SQL</li>
                     </ul>
@@ -367,6 +349,6 @@
         </div>
     </div>
 
-    <script src="js/script.js?v=6"></script>
+    <script src="js/script.js?v=7"></script>
 </body>
 </html>

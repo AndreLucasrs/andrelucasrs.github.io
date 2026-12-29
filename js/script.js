@@ -11,58 +11,40 @@ var TRANSLATIONS = {
     'aria.consoleTitle': 'Console (ou pressione `)',
     'aria.navToggle': 'Abrir menu',
     'hero.eyebrow': 'Distrito Federal, Brasil',
-    'hero.role': 'Engenheiro de Software Sênior — sistemas distribuídos & pagamentos',
-    'hero.lede': 'Construo plataformas financeiras que precisam operar com segurança e consistência em escala real —\n' +
-      '                Pix, crédito, assinaturas recorrentes — usadas por milhões de pessoas nos maiores ecossistemas de\n' +
-      '                fintech do Brasil. Nas horas livres, mantenho o\n' +
-      '                <a href="https://github.com/AndreLucasrs/aegis4j"><code>aegis4j</code></a>, uma lib própria de\n' +
-      '                agentes de IA para a JVM.',
+    'hero.role': 'Engenheiro de Software Sênior · sistemas distribuídos e pagamentos',
+    'hero.lede': 'Desenvolvo sistemas de pagamento desde 2020: Pix, crédito e assinaturas. Hoje estou no Mercado Livre. Nas horas livres, mantenho o <a href=\"https://github.com/AndreLucasrs/aegis4j\"><code>aegis4j</code></a>, uma lib de agentes de IA para a JVM.',
     'hero.emailBtn': 'Enviar e-mail',
     'sobre.title': 'Sobre',
-    'sobre.p1': 'Trabalho com desenvolvimento desde 2015 — comecei estagiando no\n' +
-      '                    <abbr title="Tribunal de Contas da União">TCU</abbr>, passei por consultorias de governo\n' +
-      '                    (BNDES, CGU, Anatel, Sicoob, Sebrae) e, desde 2020, atuo direto em pagamentos: Pix na TQI/PagSeguro,\n' +
-      '                    crédito e débito automático no PicPay, e hoje sistemas de assinatura e catálogo de conteúdo no\n' +
-      '                    Mercado Livre.',
-    'sobre.p2': 'Sou formado em Análise e Desenvolvimento de Sistemas pelo\n' +
-      '                    <a href="https://www.ifg.edu.br/formosa" target="_blank" rel="noopener">Instituto Federal de Goiás (IFG)</a>,\n' +
-      '                    onde fui bicampeão da maratona de programação com a equipe Fullstack Overkill. Gosto de arquitetura\n' +
-      '                    orientada a eventos, resiliência em sistemas financeiros, e — mais recentemente — de integrar\n' +
-      '                    fluxos com Claude Code no dia a dia (documentação, skills reutilizáveis, validação ponta a ponta).',
+    'sobre.p1': 'Comecei em 2015 como estagiário no <abbr title=\"Tribunal de Contas da União\">TCU</abbr> e depois trabalhei em consultorias que atendiam BNDES, CGU, Anatel, Sicoob e Sebrae. Desde 2020 trabalho com pagamentos: Pix na TQI/PagSeguro, crédito e débito automático no PicPay e, hoje, assinaturas e catálogo de conteúdo no Mercado Livre.',
+    'sobre.p2': 'Sou formado em Análise e Desenvolvimento de Sistemas pelo <a href=\"https://www.ifg.edu.br/formosa\" target=\"_blank\" rel=\"noopener\">Instituto Federal de Goiás (IFG)</a>, onde fui bicampeão da maratona de programação com a equipe Fullstack Overkill. Gosto de arquitetura orientada a eventos e de resiliência em sistemas financeiros. Ultimamente uso o Claude Code no dia a dia para documentação, skills reutilizáveis e validação ponta a ponta.',
     'projetos.title': 'Projetos',
-    'proj.aegis4j.desc': 'Lib Java/Kotlin de harness para agentes de IA na JVM: guardrails, skills com progressive\n' +
-      '                        disclosure, RAG, cliente MCP e model routing — providers e mecanismos construídos do zero,\n' +
-      '                        sem depender de framework de IA de terceiro.',
-    'proj.cronos.desc': 'Vitrine funcional do aegis4j: um app real de gestão de cronograma que usa os 5 pilares da lib\n' +
-      '                        (guardrails, skills, RAG, routing, MCP) em fluxos naturais, testados de ponta a ponta.',
-    'proj.shine.desc': 'Site da minha marca pessoal de tecnologia — portfólio e blog técnico.',
+    'proj.orca.desc': 'Você entrega um card e recebe uma PR em rascunho. Agentes fazem cada etapa no <a href=\"https://github.com/stablyai/orca\" target=\"_blank\" rel=\"noopener\">Orca</a>, um script do branch base decide se o código passa e um modelo de outra família revisa. Quando o aprovador fica em dúvida, o job para e pergunta. Funciona com Claude, Codex, Cursor e outros agentes.',
+    'proj.orcaPlugin.desc': 'Painel do <a href=\"https://github.com/AndreLucasrs/orca-software-factory\">orca-software-factory</a> dentro do Orca: lista os jobs e suas etapas, abre o relatório visual, responde às decisões pendentes e inicia jobs novos. Instala pelo catálogo de plugins da comunidade.',
+    'proj.lens.desc': 'Relatório visual do que foi entregue entre duas revisões do git: um HTML que funciona offline e diagramas Excalidraw de sequência, fluxo e arquitetura. Coloca o pedido ao lado da entrega, com mapa de mudanças, riscos, testes e diff por arquivo. O factory gera um ao fim de cada job.',
+    'proj.aegis4j.desc': 'Lib Java/Kotlin para colocar agentes de IA em produção na JVM: guardrails, skills com progressive disclosure, RAG, cliente MCP e roteamento de modelo. Os providers são próprios, sem framework de IA de terceiro.',
+    'proj.cronos.desc': 'App de cronograma de projetos que usa o aegis4j inteiro (guardrails, skills, RAG, roteamento e MCP), com testes de ponta a ponta.',
+    'proj.shine.desc': 'Site da minha marca pessoal de tecnologia, com portfólio e blog técnico.',
     'proj.viewGithub': 'Ver no GitHub →',
     'experiencia.title': 'Experiência',
     'exp.meli.dates': 'dez 2022 — atual',
     'exp.meli.role': 'Engenheiro de Software Sênior',
-    'exp.meli.desc': 'No Mercado Pago, atuei no motor de pagamentos recorrentes (Meli+, seguros), do design da\n' +
-      '                        solução ao monitoramento em produção. Desde fev/2025, no Mercado Play, desenvolvo\n' +
-      '                        microsserviços para o catálogo de conteúdos.',
+    'exp.meli.desc': 'No Mercado Pago, trabalhei no motor de pagamentos recorrentes (Meli+, seguros), do design ao monitoramento em produção. Desde fev/2025, no Mercado Play, desenvolvo microsserviços para o catálogo de conteúdos.',
     'exp.picpay.dates': 'ago 2021 — dez 2022',
     'exp.picpay.role': 'Engenheiro de Software Sênior',
-    'exp.picpay.desc': 'Comecei no time de empréstimos, ampliando a oferta após a aquisição do GuiaBolso e integrando\n' +
-      '                        parceiros. Liderei o desenvolvimento e lançamento do débito automático para empréstimos,\n' +
-      '                        sendo promovido a sênior no processo.',
+    'exp.picpay.desc': 'No time de empréstimos, integrei parceiros e ampliei a oferta depois da aquisição do GuiaBolso. Liderei o desenvolvimento e o lançamento do débito automático para empréstimos e fui promovido a sênior.',
     'exp.tqi.dates': 'set 2020 — ago 2021',
     'exp.tqi.role': 'Engenheiro de Software',
-    'exp.tqi.desc': 'Participei do desenvolvimento e lançamento do Pix, otimizando o tempo de resposta de\n' +
-      '                        integrações de transferência, e contribuí para uma nova versão de split de pagamento com\n' +
-      '                        foco em resiliência via arquitetura orientada a eventos.',
+    'exp.tqi.desc': 'Trabalhei no lançamento do Pix e melhorei o tempo de resposta das integrações de transferência. Também ajudei a construir a nova versão do split de pagamento, orientada a eventos.',
     'exp.tit.dates': 'jul 2020 — ago 2020',
     'exp.tit.role': 'Desenvolvedor Java',
-    'exp.tit.desc': 'Desenvolvimento de features com testes unitários.',
+    'exp.tit.desc': 'Features em Java e Angular, com testes unitários.',
     'exp.mergit.dates': 'set 2019 — jul 2020',
     'exp.mergit.role': 'Desenvolvedor de Software',
     'exp.mergit.desc': 'Desenvolvimento full-stack do "EmConta" (comparador de preços de serviços para\n' +
       '                        microempreendedores) e do "Cash Flow" (gestão de caixa para pequenos negócios).',
     'exp.mirante.dates': 'jun 2019 — set 2019',
     'exp.mirante.role': 'Desenvolvedor Java',
-    'exp.mirante.desc': 'Desenvolvimento de sistemas Java com Apache Flex e EJB, com testes de unidade.',
+    'exp.mirante.desc': 'Sistemas do Sicoob em Java, com Apache Flex e EJB.',
     'exp.polisys2019.dates': 'jan 2019 — mai 2019',
     'exp.polisys2019.role': 'Desenvolvedor Full Stack',
     'exp.polisys2019.desc': 'Sistema de gestão de reuniões para o BNDES.',
@@ -72,8 +54,7 @@ var TRANSLATIONS = {
       '                        com testes unitários e de integração.',
     'exp.tcu.dates': 'dez 2015 — ago 2017',
     'exp.tcu.role': 'Estagiário de Desenvolvimento Web',
-    'exp.tcu.desc': 'Desenvolvimento de aplicações com Oracle APEX, SQL e PL/SQL, modelagem de dados, documentação\n' +
-      '                        e suporte evolutivo.',
+    'exp.tcu.desc': 'Aplicações em Oracle APEX, SQL e PL/SQL: modelagem de dados, documentação e manutenção.',
     'skills.title': 'Skills',
     'skills.languages': 'Linguagens',
     'skills.backend': 'Backend',
@@ -91,11 +72,11 @@ var TRANSLATIONS = {
     'console.themeToggled': 'tema alternado.',
     'console.notFoundPrefix': 'comando não encontrado: ',
     'console.notFoundSuffix': ' (tente "help")',
-    'console.cmd.whoami': 'André Lucas — engenheiro de software sênior. Sistemas distribuídos & pagamentos, hoje no Mercado Livre.',
+    'console.cmd.whoami': 'André Lucas, engenheiro de software sênior. Sistemas distribuídos e pagamentos, hoje no Mercado Livre.',
     'console.cmd.skills': 'Java, Kotlin, TypeScript, Spring, Kafka, PostgreSQL, AWS/GCP, Kubernetes, RAG, MCP.',
-    'console.cmd.projects': 'aegis4j, Cronos, Shine Tecnologia — veja a seção "Projetos" acima.',
+    'console.cmd.projects': 'orca-software-factory (+ plugin e delivery-lens), aegis4j, Cronos, Shine Tecnologia. Veja a seção \"Projetos\".',
     'console.cmd.experience': 'Mercado Livre → PicPay → TQI/PagSeguro → ... → TCU. Veja a seção "Experiência".',
-    'console.cmd.contact': 'andrelrs.v@gmail.com — ou LinkedIn/GitHub no rodapé.',
+    'console.cmd.contact': 'andrelrs.v@gmail.com, ou LinkedIn/GitHub no rodapé.',
     'console.cmd.sudo': 'Permissão negada. (relaxa, você não precisa de root nesse site)',
     'console.cmd.ls': 'sobre  projetos  experiencia  skills  contato',
     'console.cmd.pwd': '/home/andre/portfolio'
@@ -112,58 +93,40 @@ var TRANSLATIONS = {
     'aria.consoleTitle': 'Console (or press `)',
     'aria.navToggle': 'Open menu',
     'hero.eyebrow': 'Distrito Federal, Brazil',
-    'hero.role': 'Senior Software Engineer — distributed systems & payments',
-    'hero.lede': 'I build financial platforms that need to operate securely and consistently at real scale —\n' +
-      '                Pix, credit, recurring subscriptions — used by millions of people across Brazil\'s largest fintech\n' +
-      '                ecosystems. In my spare time, I maintain\n' +
-      '                <a href="https://github.com/AndreLucasrs/aegis4j"><code>aegis4j</code></a>, my own AI agent library\n' +
-      '                for the JVM.',
+    'hero.role': 'Senior Software Engineer · distributed systems and payments',
+    'hero.lede': 'I\'ve built payment systems since 2020: Pix, credit and subscriptions. Today I\'m at Mercado Livre. In my spare time, I maintain <a href=\"https://github.com/AndreLucasrs/aegis4j\"><code>aegis4j</code></a>, an AI agent library for the JVM.',
     'hero.emailBtn': 'Send email',
     'sobre.title': 'About',
-    'sobre.p1': 'I\'ve been developing software since 2015 — I started as an intern at the\n' +
-      '                    <abbr title="Brazilian Federal Court of Accounts">TCU</abbr>, worked through government consulting\n' +
-      '                    firms (BNDES, CGU, Anatel, Sicoob, Sebrae) and, since 2020, I\'ve worked directly in payments: Pix at\n' +
-      '                    TQI/PagSeguro, credit and auto-debit at PicPay, and today subscription and content catalog systems\n' +
-      '                    at Mercado Livre.',
-    'sobre.p2': 'I hold a degree in Systems Analysis and Development from\n' +
-      '                    <a href="https://www.ifg.edu.br/formosa" target="_blank" rel="noopener">Instituto Federal de Goiás (IFG)</a>,\n' +
-      '                    where I was a two-time programming marathon champion with team Fullstack Overkill. I enjoy\n' +
-      '                    event-driven architecture, resilience in financial systems, and — more recently — integrating\n' +
-      '                    Claude Code into my daily workflow (documentation, reusable skills, end-to-end validation).',
+    'sobre.p1': 'I started in 2015 as an intern at the <abbr title=\"Brazilian Federal Court of Accounts\">TCU</abbr>, then worked at consulting firms serving BNDES, CGU, Anatel, Sicoob and Sebrae. Since 2020 I\'ve worked in payments: Pix at TQI/PagSeguro, credit and auto-debit at PicPay and, today, subscriptions and the content catalog at Mercado Livre.',
+    'sobre.p2': 'I hold a degree in Systems Analysis and Development from <a href=\"https://www.ifg.edu.br/formosa\" target=\"_blank\" rel=\"noopener\">Instituto Federal de Goiás (IFG)</a>, where I won the programming marathon twice with team Fullstack Overkill. I like event-driven architecture and resilience in financial systems. Lately I use Claude Code every day for documentation, reusable skills and end-to-end validation.',
     'projetos.title': 'Projects',
-    'proj.aegis4j.desc': 'Java/Kotlin harness library for AI agents on the JVM: guardrails, skills with progressive\n' +
-      '                        disclosure, RAG, MCP client and model routing — providers and mechanisms built from scratch,\n' +
-      '                        with no dependency on third-party AI frameworks.',
-    'proj.cronos.desc': 'A functional showcase for aegis4j: a real schedule-management app that uses the library\'s 5\n' +
-      '                        pillars (guardrails, skills, RAG, routing, MCP) in natural flows, tested end to end.',
-    'proj.shine.desc': 'Website for my personal tech brand — portfolio and technical blog.',
+    'proj.orca.desc': 'A card goes in, a draft PR comes out. Agents do each step inside <a href=\"https://github.com/stablyai/orca\" target=\"_blank\" rel=\"noopener\">Orca</a>, a script from the base branch decides if the code passes, and a model from another family reviews it. When the approver is unsure, the job stops and asks. Works with Claude, Codex, Cursor and other agents.',
+    'proj.orcaPlugin.desc': 'A panel for <a href=\"https://github.com/AndreLucasrs/orca-software-factory\">orca-software-factory</a> inside Orca: lists jobs and their stages, opens the visual report, answers pending decisions and starts new jobs. Installs from the community plugin catalog.',
+    'proj.lens.desc': 'A visual report of what was delivered between two git revisions: an HTML file that works offline plus Excalidraw sequence, flow and architecture diagrams. It puts the request next to the delivery, with a change map, risks, tests and per-file diff. The factory renders one at the end of every job.',
+    'proj.aegis4j.desc': 'Java/Kotlin library for running AI agents in production on the JVM: guardrails, skills with progressive disclosure, RAG, an MCP client and model routing. Its own providers, no third-party AI framework.',
+    'proj.cronos.desc': 'A project schedule app that uses all of aegis4j (guardrails, skills, RAG, routing and MCP), tested end to end.',
+    'proj.shine.desc': 'Website for my personal tech brand, with a portfolio and technical blog.',
     'proj.viewGithub': 'View on GitHub →',
     'experiencia.title': 'Experience',
     'exp.meli.dates': 'Dec 2022 — present',
     'exp.meli.role': 'Senior Software Engineer',
-    'exp.meli.desc': 'At Mercado Pago, I worked on the recurring payments engine (Meli+, insurance), from solution\n' +
-      '                        design to production monitoring. Since Feb/2025, at Mercado Play, I develop microservices\n' +
-      '                        for the content catalog.',
+    'exp.meli.desc': 'At Mercado Pago, I worked on the recurring payments engine (Meli+, insurance), from design to production monitoring. Since Feb/2025, at Mercado Play, I build microservices for the content catalog.',
     'exp.picpay.dates': 'Aug 2021 — Dec 2022',
     'exp.picpay.role': 'Senior Software Engineer',
-    'exp.picpay.desc': 'I started on the loans team, expanding the offering after the GuiaBolso acquisition and\n' +
-      '                        integrating partners. I led the development and launch of auto-debit for loans, being\n' +
-      '                        promoted to senior in the process.',
+    'exp.picpay.desc': 'On the loans team, I integrated partners and expanded the offering after the GuiaBolso acquisition. I led the development and launch of auto-debit for loans and was promoted to senior.',
     'exp.tqi.dates': 'Sep 2020 — Aug 2021',
     'exp.tqi.role': 'Software Engineer',
-    'exp.tqi.desc': 'I took part in the development and launch of Pix, optimizing response times for transfer\n' +
-      '                        integrations, and contributed to a new payment-split version focused on resilience through\n' +
-      '                        event-driven architecture.',
+    'exp.tqi.desc': 'I worked on the Pix launch and improved response times for transfer integrations. I also helped build the new event-driven version of payment split.',
     'exp.tit.dates': 'Jul 2020 — Aug 2020',
     'exp.tit.role': 'Java Developer',
-    'exp.tit.desc': 'Feature development with unit tests.',
+    'exp.tit.desc': 'Features in Java and Angular, with unit tests.',
     'exp.mergit.dates': 'Sep 2019 — Jul 2020',
     'exp.mergit.role': 'Software Developer',
     'exp.mergit.desc': 'Full-stack development of "EmConta" (a service price comparator for micro-entrepreneurs) and\n' +
       '                        "Cash Flow" (cash management for small businesses).',
     'exp.mirante.dates': 'Jun 2019 — Sep 2019',
     'exp.mirante.role': 'Java Developer',
-    'exp.mirante.desc': 'Development of Java systems with Apache Flex and EJB, with unit tests.',
+    'exp.mirante.desc': 'Sicoob systems in Java, with Apache Flex and EJB.',
     'exp.polisys2019.dates': 'Jan 2019 — May 2019',
     'exp.polisys2019.role': 'Full Stack Developer',
     'exp.polisys2019.desc': 'Meeting management system for BNDES.',
@@ -173,8 +136,7 @@ var TRANSLATIONS = {
       '                        unit and integration tests.',
     'exp.tcu.dates': 'Dec 2015 — Aug 2017',
     'exp.tcu.role': 'Web Development Intern',
-    'exp.tcu.desc': 'Application development with Oracle APEX, SQL and PL/SQL, data modeling, documentation and\n' +
-      '                        ongoing support.',
+    'exp.tcu.desc': 'Applications in Oracle APEX, SQL and PL/SQL: data modeling, documentation and maintenance.',
     'skills.title': 'Skills',
     'skills.languages': 'Languages',
     'skills.backend': 'Backend',
@@ -192,11 +154,11 @@ var TRANSLATIONS = {
     'console.themeToggled': 'theme toggled.',
     'console.notFoundPrefix': 'command not found: ',
     'console.notFoundSuffix': ' (try "help")',
-    'console.cmd.whoami': 'André Lucas — senior software engineer. Distributed systems & payments, currently at Mercado Livre.',
+    'console.cmd.whoami': 'André Lucas, senior software engineer. Distributed systems and payments, currently at Mercado Livre.',
     'console.cmd.skills': 'Java, Kotlin, TypeScript, Spring, Kafka, PostgreSQL, AWS/GCP, Kubernetes, RAG, MCP.',
-    'console.cmd.projects': 'aegis4j, Cronos, Shine Tecnologia — see the "Projects" section above.',
+    'console.cmd.projects': 'orca-software-factory (+ plugin and delivery-lens), aegis4j, Cronos, Shine Tecnologia. See the \"Projects\" section.',
     'console.cmd.experience': 'Mercado Livre → PicPay → TQI/PagSeguro → ... → TCU. See the "Experience" section.',
-    'console.cmd.contact': 'andrelrs.v@gmail.com — or LinkedIn/GitHub in the footer.',
+    'console.cmd.contact': 'andrelrs.v@gmail.com, or LinkedIn/GitHub in the footer.',
     'console.cmd.sudo': "Permission denied. (relax, you don't need root on this site)",
     'console.cmd.ls': 'about  projects  experience  skills  contact',
     'console.cmd.pwd': '/home/andre/portfolio'
