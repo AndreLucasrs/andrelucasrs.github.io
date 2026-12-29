@@ -316,8 +316,12 @@ main, .site-footer {
 .card-links {
     display: flex;
     flex-wrap: wrap;
-    gap: 8px 16px;
+    gap: 6px 16px;
     margin-top: auto;
+}
+
+.card-links .card-link {
+    font-size: 0.8rem;
 }
 
 /* Scroll reveal ------------------------------------------------------------ */
