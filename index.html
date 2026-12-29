@@ -12,7 +12,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
     <link rel="stylesheet" href="css/normalize.css">
-    <link rel="stylesheet" href="css/styles.css?v=7">
+    <link rel="stylesheet" href="css/styles.css?v=8">
     <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
     <link rel="icon" href="img/favicon.ico" type="image/x-icon">
     <title>André Lucas — Engenheiro de Software</title>
@@ -72,27 +72,35 @@
             <div class="project-grid">
                 <article class="project-card reveal">
                     <h3>orca-software-factory</h3>
-                    <p data-i18n-html="proj.orca.desc">Você entrega um card e recebe uma PR em rascunho. Agentes fazem cada etapa no <a href="https://github.com/stablyai/orca" target="_blank" rel="noopener">Orca</a>, um script do branch base decide se o código passa e um modelo de outra família revisa. Quando o aprovador fica em dúvida, o job para e pergunta. Funciona com Claude, Codex, Cursor e outros agentes.</p>
+                    <p data-i18n-html="proj.orca.desc">A CLI da fábrica, que o plugin Software Factory usa. Você entrega um card e recebe uma PR em rascunho. Agentes fazem cada etapa no <a href="https://github.com/stablyai/orca" target="_blank" rel="noopener">Orca</a>, um script do branch base decide se o código passa e um modelo de outra família revisa. Quando o aprovador fica em dúvida, o job para e pergunta. Funciona com Claude, Codex, Cursor e outros agentes.</p>
                     <ul class="tags">
                         <li>JavaScript</li><li>Node.js</li><li>Orca</li><li>Agentes</li>
                     </ul>
                     <a class="card-link" href="https://github.com/AndreLucasrs/orca-software-factory" target="_blank" rel="noopener" data-i18n="proj.viewGithub">Ver no GitHub →</a>
                 </article>
                 <article class="project-card reveal">
-                    <h3>orca-software-factory-plugin</h3>
-                    <p data-i18n-html="proj.orcaPlugin.desc">Painel do <a href="https://github.com/AndreLucasrs/orca-software-factory">orca-software-factory</a> dentro do Orca: lista os jobs e suas etapas, abre o relatório visual, responde às decisões pendentes e inicia jobs novos. Instala pelo catálogo de plugins da comunidade.</p>
+                    <h3>Software Factory</h3>
+                    <p data-i18n-html="proj.orcaPlugin.desc">Plugin do Orca que coloca a fábrica na barra lateral: lista os jobs e suas etapas, abre o relatório visual, responde às decisões pendentes e inicia jobs novos. Por baixo, roda a CLI <a href="https://github.com/AndreLucasrs/orca-software-factory">orca-software-factory</a>.</p>
                     <ul class="tags">
                         <li>TypeScript</li><li>Orca</li>
                     </ul>
-                    <a class="card-link" href="https://github.com/AndreLucasrs/orca-software-factory-plugin" target="_blank" rel="noopener" data-i18n="proj.viewGithub">Ver no GitHub →</a>
+                    <div class="card-links">
+                        <a class="card-link" href="https://orca.dev/plugins/andrelucasrs/orca-software-factory-plugin" target="_blank" rel="noopener" data-i18n="proj.linkOrcaDev">orca.dev →</a>
+                        <a class="card-link" href="https://orca.dev/plugins/andrelucasrs.software-factory?catalog=community" target="_blank" rel="noopener" data-i18n="proj.linkOpenOrca">Abrir no Orca →</a>
+                        <a class="card-link" href="https://github.com/AndreLucasrs/orca-software-factory-plugin" target="_blank" rel="noopener" data-i18n="proj.linkGithub">GitHub →</a>
+                    </div>
                 </article>
                 <article class="project-card reveal">
-                    <h3>delivery-lens</h3>
-                    <p data-i18n-html="proj.lens.desc">Relatório visual do que foi entregue entre duas revisões do git: um HTML que funciona offline e diagramas Excalidraw de sequência, fluxo e arquitetura. Coloca o pedido ao lado da entrega, com mapa de mudanças, riscos, testes e diff por arquivo. O factory gera um ao fim de cada job.</p>
+                    <h3>Delivery Lens</h3>
+                    <p data-i18n-html="proj.lens.desc">Plugin do Orca e CLI que mostram o que foi entregue entre duas revisões do git: um HTML que funciona offline e diagramas Excalidraw de sequência, fluxo e arquitetura. Coloca o pedido ao lado da entrega, com mapa de mudanças, riscos, testes e diff por arquivo. A fábrica gera um ao fim de cada job.</p>
                     <ul class="tags">
                         <li>JavaScript</li><li>Node.js</li><li>Excalidraw</li>
                     </ul>
-                    <a class="card-link" href="https://github.com/AndreLucasrs/delivery-lens" target="_blank" rel="noopener" data-i18n="proj.viewGithub">Ver no GitHub →</a>
+                    <div class="card-links">
+                        <a class="card-link" href="https://orca.dev/plugins/AndreLucasrs/delivery-lens" target="_blank" rel="noopener" data-i18n="proj.linkOrcaDev">orca.dev →</a>
+                        <a class="card-link" href="https://orca.dev/plugins/andrelucasrs.delivery-lens?catalog=community" target="_blank" rel="noopener" data-i18n="proj.linkOpenOrca">Abrir no Orca →</a>
+                        <a class="card-link" href="https://github.com/AndreLucasrs/delivery-lens" target="_blank" rel="noopener" data-i18n="proj.linkGithub">GitHub →</a>
+                    </div>
                 </article>
                 <article class="project-card reveal">
                     <h3>aegis4j</h3>
@@ -349,6 +357,6 @@
         </div>
     </div>
 
-    <script src="js/script.js?v=7"></script>
+    <script src="js/script.js?v=8"></script>
 </body>
 </html>

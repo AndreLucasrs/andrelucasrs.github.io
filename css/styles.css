@@ -313,6 +313,13 @@ main, .site-footer {
     font-weight: 500;
 }
 
+.card-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    margin-top: auto;
+}
+
 /* Scroll reveal ------------------------------------------------------------ */
 
 .reveal {
